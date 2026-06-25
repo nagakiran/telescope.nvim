@@ -373,6 +373,12 @@ builtin.tagstack = require_on_exported_call("telescope.builtin.__internal").tags
 ---@field fname_width number: defines the width of the filename section (default: 30)
 builtin.jumplist = require_on_exported_call("telescope.builtin.__internal").jumplist
 
+--- Lists items from Vim's changelist, jumps to location on `<cr>`
+---@param opts table: options to pass to the picker
+---@field show_line boolean: show results text (default: true)
+---@field trim_text boolean: trim results text (default: false)
+builtin.changelist = require_on_exported_call("telescope.builtin.__internal").changelist
+
 --
 --
 -- LSP-related Pickers
